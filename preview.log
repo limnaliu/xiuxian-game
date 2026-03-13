@@ -1,0 +1,8 @@
+
+> xiuxian-h5-game@1.0.0 preview /root/.openclaw/workspace/xiuxian-game
+> vite preview --host 0.0.0.0 --port 80
+
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+  ➜  Local:   http://localhost:80/
+  ➜  Network: http://10.1.0.5:80/
+ ELIFECYCLE  Command failed.
